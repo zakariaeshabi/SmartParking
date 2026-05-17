@@ -7,7 +7,7 @@ SmartParking est une application mobile Android intelligente pour la recherche, 
 Ce projet Android communique avec un backend Spring Boot via des API REST.
 
 Lien du backend :
-https://github.com/zakariae6565/smartparking-backend
+https://github.com/zakariaeshabi/smartparking-backend
 
 ## Rôle de l'application Android
 
