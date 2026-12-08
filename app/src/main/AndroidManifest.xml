@@ -23,7 +23,7 @@
 
         <meta-data
             android:name="com.google.android.geo.API_KEY"
-            android:value="AIzaSyBFQ72G8oEOoB902zNAFTR6DJw68Ss2DXk" />
+            android:value="${MAPS_API_KEY}" />
 
         <activity
             android:name=".SplashActivity"
